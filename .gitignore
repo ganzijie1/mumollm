@@ -1,0 +1,19 @@
+config.json
+*.backup-*
+*.log
+*.pyc
+__pycache__/
+.venv/
+report.json
+samples_300.csv
+
+# Third-party binaries, copyrighted game data, and model weights.
+*.exe
+*.dll
+*.gguf
+*.bin
+*.cue
+*.I2
+*.I2S
+LunaTranslator*/
+llama.cpp*/

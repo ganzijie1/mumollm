@@ -1,0 +1,10 @@
+{
+  "llama_server": "C:\\GameTranslationTools\\llama.cpp-b9637-cuda12\\llama-server.exe",
+  "sakura_model": "C:\\GameTranslationTools\\SakuraLLM\\models\\sakura-7b-qwen2.5-v1.0-iq4xs.gguf",
+  "luna_exe": "C:\\GameTranslationTools\\LunaTranslator_x64\\LunaTranslator.exe",
+  "host": "127.0.0.1",
+  "port": 8080,
+  "context_size": 4096,
+  "gpu_layers": 99,
+  "log_directory": "C:\\GameTranslationTools\\SakuraLLM"
+}
